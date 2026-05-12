@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(17, 14, 14);
+    position: relative;
+}
+h1{
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-weight: 200;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+.logo{
+    display: flex;
+    justify-content: center;
+    height: 5%;
+}
+#drinks{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.i1, .i2, .i3, .i4{
+     height: 300px;
+     width: 250px;
+
+}
+
+.card1, .card2, .card3, .card4{
+    height: 500px;
+    width: 300px ;
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.inbox{
+    position: absolute;
+    top: 130px;
+    left: 80px;
+    display:flex;
+    align-items: center;
+    flex-direction: row;
+    height: 30px;
+    width: 90px;
+    border: 1px solid orange;
+    border-radius: 20px;
+}
+.inbox i{
+    position: absolute;
+    height:10px;
+    width: 10px;
+    padding-bottom: 18px;
+    padding-left: 4px;
+}
+
+h4{
+    font-family: 'Montserrat', sans-serif;
+    color: orange;
+    font-size: 12px;
+    font-weight: 100;
+    padding-left: 25px;
+}
+.ri-star-s-fill{
+    color: orange;
+}
+
+h2{
+    color: white;
+    padding-left: 55px;
+}
+h3{
+    color: grey;
+    padding-left: 55px;
+    font-weight: 100;
+    font-size: 15px;
+}
+.line{
+    width: 50px;
+    height: 1px;
+    background: orange;
+    transform: translate(100px,20px);
+}
+.price{
+    font-size: 30px;
+    padding-top: 40px;
+    color: orange;
+}
+
+.circle{
+    position: absolute;
+    top: 130px;
+    left: 1150px;
+    display:flex;
+    align-items: center;
+    flex-direction: row;
+    height: 30px;
+    width: 90px;
+    border: 1px solid orange;
+    border-radius: 20px;
+}
+.ri-circle-fill{
+    color: orange;
+    padding-left: 10px;
+}
+
+h5{
+    color: orange;
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px;
+    font-weight: 100;
+}
+
+#bottom{
+    height: 400px;
+    width: calc(100% - 50px - 50px);
+    border: 1px solid orange;
+    margin: 50px;
+    border-radius: 20px;
+}
+
+.bimg{
+    height: 100%;
+    width: 20%;
+    padding-left: 40px;
+}
+
+#bottom{
+    display: flex;
+}
+p{
+    color: white;
+}
+.btext{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: orange;
+    margin-top: 35px;
+    display: block;
+    margin-left: 70px;
+}
+.btext1{
+    width: 900px;
+    display: block;
+    margin-left: 70px;
+}
+
+.btext2{
+    display: block;
+    padding: 0;
+    margin-left: 70px;
+    color: grey;
+    font-size: 15px;
+    font-weight: 100;
+    font-family: 'Montserrat', sans-serif;
+    padding-top: 10px;
+    
+}
+p{
+    margin-left: 70px;
+    color: grey;
+    font-size: 15px;
+    font-weight: 100;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 25px;
+    padding-top: 20px;
+}
+
+.bottombt{
+    height: 50px;
+    width: 300px;;
+    border: 1px solid orange;
+    border-radius: 50px;
+    transform: translate(-900px,280px);
+    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bttext{
+    color: orange;
+    font-size: 15px;
+    font-weight: 100;
+    width: 150px;
+    font-family: 'Montserrat', sans-serif;
+    padding-top: 1px;
+}
+
+.ri-arrow-right-line{
+    font-size: 20px;
+    color: orange;
+}
+
+h2{
+    font-weight: 100;
+}
+
+.btmline{
+    width: 100%;
+    height: 1px;
+    background: orange;
+}
+.btmgrid{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.centretext{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+h3{
+    color: grey;
+}
+
+.crc{
+    font-size: 5px;
+}
+
+.righttext{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-right: 40px;
+}
+
+.card1{
+    z-index: 1;
+    overflow: visible;
+}
